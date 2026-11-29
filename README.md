@@ -1,114 +1,108 @@
-<img src="plugin/ressources/icone.png" width="128" align="right" alt="Icône">
+<p align="center">
+  <img src="images/icone.png" width="140" alt="Icône d'Atelier Ampli">
+</p>
 
-# Atelier Ampli
+<h1 align="center">Atelier Ampli</h1>
 
-Ampli guitare et basse à lampes, simulé composant par composant : préampli,
-tone stack, étage de puissance push-pull, transformateur de sortie, alimentation,
-pédalier et enceinte. Plugin **VST3** (Windows et macOS), **AU** (macOS) et
-application autonome, avec une interface en 2D ou en 3D.
+<p align="center">
+  Ampli guitare et basse à lampes, simulé composant par composant.<br>
+  Plugin <b>VST3</b> (Windows, macOS), <b>AU</b> (macOS) et application autonome.
+</p>
 
-![L'ampli](docs/images/ampli.jpg)
+<p align="center">
+  <a href="https://github.com/BobFredGard/Atelier-Ampli/releases/latest"><b>⬇ Télécharger la dernière version</b></a>
+</p>
 
-## Ce qu'il contient
+![L'ampli, vue de face](images/ampli.jpg)
 
-- **Moteur à circuits** : les étages à triodes et à pentodes sont résolus par la
-  méthode nodale DK (Newton à chaque échantillon), avec courant de grille,
-  effet Miller, saturation du transformateur et affaissement de l'alimentation.
-- **10 canaux calibrés** sur des enregistrements entrée/sortie d'amplis réels
-  (clair, crunch, saturé, lead, petits amplis), plus un canal à réglage libre.
-- **34 préréglages** classés en 10 genres : clair et jazz, funk et soul, country
-  et surf, blues, rock, hard rock, métal, planant et ambiance, fuzz et psyché, basse.
-- **Pédalier** de 20 pédales : 11 sur la planche (porte anti-bruit, compresseur,
-  overdrive, drive transparent, fuzz, chorus, phaser, flanger, trémolo, écho,
-  réverb) et 9 au rangement (boost, distorsion, fuzz au germanium, fuzz à
-  l'octave, vibe, égaliseur, écho à bande, réverb à ressorts…). Ordre libre,
-  glisser-déposer.
-- **Prise de son** : enceinte (1×12 à 4×12, 1×15), haut-parleur, deux micros
-  (dynamique, ruban, statique) placés à la souris, pièce (cabine, studio, salle),
-  ou réponse d'enceinte personnelle.
-- **Interface** en 2D ou en 3D, de 640 × 413 jusqu'à la 4K, plein écran,
-  toute la largeur de l'écran. Fonctionne **sans internet**.
-- Interrupteurs **MARCHE** et **JEU** (veille) : chauffe des lampes et coupure
-  de la haute tension, comme sur un vrai ampli.
+## En bref
 
-| Pédalier | Arrière |
+- **Des lampes simulées pour de vrai** : préampli, réglages de tonalité, étage de
+  puissance, transformateur et alimentation calculés à chaque échantillon. L'ampli
+  chauffe, sature et s'affaisse quand on attaque fort, comme un vrai.
+- **10 amplis** réglés sur des enregistrements d'amplis réels, plus un ampli à
+  réglage libre :
+  Mésa Bougie (clair, crunch, saturé), Bognard (clair, crunch), Soldat-No lead,
+  Marshmal 50 W, Finder Champignon 5 W, Vosges AC15, Tiny Terrier 1 W.
+- **34 préréglages** en 10 genres : clair et jazz, funk et soul, country et surf,
+  blues, rock, hard rock, métal, planant, fuzz et psyché, basse.
+- **20 pédales** à placer dans l'ordre voulu en les faisant glisser.
+- **Prise de son** : enceinte, haut-parleur, deux micros placés à la souris, pièce.
+- **Interface 2D ou 3D**, du petit écran à la 4K. Fonctionne **sans internet**.
+- **Mise à jour automatique** : rien à faire, la nouvelle version s'installe toute seule.
+
+## Le pédalier
+
+Porte anti-bruit, compresseur, overdrive, drive transparent, fuzz, chorus, phaser,
+flanger, trémolo, écho, réverb, et 9 autres au rangement (boost, distorsion, fuzz
+au germanium, fuzz à l'octave, vibe, égaliseur, écho à bande, réverb à ressorts…).
+
+![Le pédalier](images/pedalier.jpg)
+
+## L'arrière et l'enceinte
+
+| Arrière de l'ampli | Enceinte et micros |
 |---|---|
-| ![Pédalier](docs/images/pedalier.jpg) | ![Arrière de l'ampli](docs/images/arriere.jpg) |
+| ![Arrière de l'ampli](images/arriere.jpg) | ![Enceinte et micros](images/enceinte.jpg) |
 
-| Enceinte | Vue 3D |
+Enceintes de 1×12 à 4×12 et 1×15, micros dynamique, ruban ou statique, cabine,
+studio ou salle. On peut aussi charger sa propre réponse d'enceinte.
+
+## En 3D
+
+| Ampli | Pédalier |
 |---|---|
-| ![Enceinte](docs/images/enceinte.jpg) | ![Ampli en 3D](docs/images/ampli-3d.jpg) |
-
-![Pédalier en 3D](docs/images/pedalier-3d.jpg)
+| ![Ampli en 3D](images/ampli-3d.jpg) | ![Pédalier en 3D](images/pedalier-3d.jpg) |
 
 ## Installation
 
-Page des versions : [github.com/BobFredGard/Atelier-Ampli/releases](https://github.com/BobFredGard/Atelier-Ampli/releases), dernière version : prendre l'installateur.
+Sur la page [**Versions**](https://github.com/BobFredGard/Atelier-Ampli/releases/latest),
+prendre l'installateur de son système.
 
 ### Windows 10 et 11 (64 bits)
 
-`Atelier-Ampli-windows-installateur.exe` : installe le VST3 dans
-`C:\Program Files\Common Files\VST3\`, l'application dans `Program Files`
-(menu Démarrer), puis relancer le logiciel de musique et lui faire rechercher
-les nouveaux plugins. Désinstallation : Paramètres > Applications.
-Non signé : SmartScreen peut avertir (« Informations complémentaires », puis
-« Exécuter quand même »). Bouton « Audio… » de l'application : choisir ASIO
-(pilote de l'interface audio, ou ASIO4ALL) pour une latence faible.
+1. Télécharger **`Atelier-Ampli-windows-installateur.exe`** et le lancer.
+2. Si Windows avertit (« Windows a protégé votre ordinateur ») : *Informations
+   complémentaires*, puis *Exécuter quand même*. L'installateur n'est pas signé.
+3. Relancer le logiciel de musique et lui faire rechercher les nouveaux plugins.
+
+Le plugin VST3 va dans `C:\Program Files\Common Files\VST3\`, l'application dans
+le menu Démarrer. Pour une latence faible dans l'application : bouton **Audio…**,
+choisir **ASIO** (pilote de l'interface audio, ou ASIO4ALL).
+
+Désinstaller : Paramètres > Applications > Atelier Ampli.
 
 ### macOS 11 ou plus récent (Apple Silicon et Intel)
 
-`Atelier-Ampli-mac-installateur.pkg` : installe, pour l'utilisateur seul et sans
-mot de passe, le VST3 et l'AU (`~/Library/Audio/Plug-Ins/`) et l'application
-(`~/Applications`). Sans certificat Apple, macOS refuse d'abord de l'ouvrir :
-Réglages Système > Confidentialité et sécurité > « Ouvrir quand même » (en bas),
-une seule fois. Les fichiers installés ne sont plus bloqués.
+1. Télécharger **`Atelier-Ampli-mac-installateur.pkg`** et l'ouvrir.
+2. La première fois, macOS refuse de l'ouvrir (pas de certificat Apple) :
+   Réglages Système > Confidentialité et sécurité > **Ouvrir quand même**, en bas.
+3. Suivre l'installateur. Aucun mot de passe n'est demandé.
 
-Au premier lancement, accepter l'accès au micro (c'est l'entrée de l'interface
-audio). En cas de refus : Réglages Système > Confidentialité et sécurité > Micro.
-Dans un logiciel de musique, c'est lui qui doit avoir cet accès.
+Le VST3 et l'AU vont dans `~/Library/Audio/Plug-Ins/`, l'application dans
+`~/Applications`. Au premier lancement, accepter l'accès au **micro** : c'est
+l'entrée de l'interface audio.
 
-Les zip restent sur la page (installation à la main, voir `LISEZMOI` dedans) :
-c'est eux que la mise à jour automatique télécharge.
+### Installation à la main
 
-## Mise à jour automatique
+Les fichiers `.zip` de la page des versions contiennent les mêmes plugins, avec un
+`LISEZMOI` qui explique où les copier.
 
-Les versions à installer sont publiées dans le dépôt public
-[BobFredGard/Atelier-Ampli](https://github.com/BobFredGard/Atelier-Ampli/releases)
-(fichiers à installer seulement ; le code reste ici, privé). Aucun jeton.
+## Mise à jour
 
-À chaque ouverture, le plugin regarde la dernière version ; si elle est plus
-récente, il l'installe aussitôt, sans rien demander. Sous Windows, les fichiers
-sont remplacés dès que le plugin n'est plus chargé (fermeture du logiciel de
-musique et de l'application) ; sous macOS, tout de suite pour les plugins (les
-recharger), à la fermeture pour l'application. Installé par l'installateur, rien
-ne demande de droits d'administrateur. Journal : `maj.log` dans le dossier de données
-(`%APPDATA%\Atelier Ampli\` ou `~/Library/Application Support/Atelier Ampli/`).
+Rien à faire. À chaque ouverture, le plugin regarde s'il existe une version plus
+récente sur cette page et l'installe sans rien demander. La version installée
+s'affiche dans la barre du haut, à côté du logo ; le bouton **Atelier** permet de
+vérifier tout de suite.
 
-## Compiler
+- **Windows** : les fichiers sont remplacés quand le logiciel de musique et
+  l'application sont fermés.
+- **macOS** : les plugins sont remplacés tout de suite (les recharger),
+  l'application à sa fermeture.
 
-Le plugin est en C++ avec JUCE 8 (récupéré par CMake) ; l'interface est la page
-web de `interface/maquette`, embarquée dans le plugin.
+## État du projet
 
-```sh
-# Windows (Visual Studio 2022 ; paquet NuGet WebView2, voir NOTES.md)
-cmake -S plugin -B plugin/build -G "Visual Studio 17 2022" -A x64
-cmake --build plugin/build --config Release
-```
+Version de test, en cours de mise au point. Le code source n'est pas publié ici :
+ce dépôt ne contient que les fichiers à installer.
 
-macOS : compilé par GitHub Actions (`.github/workflows/mac.yml`), binaire
-universel. Une étiquette `v*` joint le zip macOS à la version du même nom.
-
-## Organisation
-
-| Dossier | Contenu |
-|---|---|
-| `*.py` (racine) | prototype Python : circuits, tone stack, étage de puissance, pédales, calibration |
-| `plugin/` | plugin C++ : moteur, processeur, éditeur, tests |
-| `interface/maquette/` | interface (HTML, Canvas 2D, Three.js) |
-| `NOTES.md` | note de passation détaillée : modèles, mesures, choix, points ouverts |
-
-## Licence
-
-Usage personnel. JUCE est sous double licence (AGPLv3 ou licence commerciale) ;
-voir NOTES.md avant toute diffusion publique. Polices (OFL 1.1) et Three.js
-(MIT) : `interface/maquette/hors-ligne/LICENCES.txt`.
+Les noms des amplis sont des clins d'œil : aucun lien avec les fabricants.

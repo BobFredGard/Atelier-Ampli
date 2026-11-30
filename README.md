@@ -20,22 +20,38 @@
 - **Des lampes simulées pour de vrai** : préampli, réglages de tonalité, étage de
   puissance, transformateur et alimentation calculés à chaque échantillon. L'ampli
   chauffe, sature et s'affaisse quand on attaque fort, comme un vrai.
-- **10 amplis** réglés sur des enregistrements d'amplis réels, plus un ampli à
-  réglage libre :
-  Mésa Bougie (clair, crunch, saturé), Bognard (clair, crunch), Soldat-No lead,
-  Marshmal 50 W, Finder Champignon 5 W, Vosges AC15, Tiny Terrier 1 W.
-- **34 préréglages** en 10 genres : clair et jazz, funk et soul, country et surf,
-  blues, rock, hard rock, métal, planant, fuzz et psyché, basse.
-- **20 pédales** à placer dans l'ordre voulu en les faisant glisser.
-- **Prise de son** : enceinte, haut-parleur, deux micros placés à la souris, pièce.
+- **12 têtes d'ampli, guitare et basse**, chacune avec ses canaux, réglées sur des
+  enregistrements d'amplis réels : moderne à fort gain, boutique américaine, lead
+  américaine, britannique 50 W, petites 15 W, 5 W et 1 W, clair 60, et quatre
+  amplis basse (Basse 59, 60, 70 et moderne). En plus : l'Atelier, à réglage libre.
+- **Profils NAM** : charger ses propres captures d'amplis, de pédales ou d'enceintes,
+  ou en choisir directement sur TONE3000.
+- **83 préréglages** en 11 genres : clair et jazz, funk et soul, country et surf,
+  blues, rock, hard rock, métal, planant, fuzz et psyché, basse, synthé.
+- **35 pédales** à placer dans l'ordre voulu en les faisant glisser, dont six pour
+  la basse et un synthé guitare et basse.
+- **Effets en stéréo** après l'enceinte : chorus, échos, réverbs, trémolo…
+- **Prise de son** : une ou deux enceintes, haut-parleurs, deux micros par enceinte
+  placés à la souris, pièce.
+- **Comparaison A/B**, tempo de la session ou TAP, commande par MIDI.
 - **Interface 2D ou 3D**, du petit écran à la 4K. Fonctionne **sans internet**.
 - **Mise à jour automatique** : rien à faire, la nouvelle version s'installe toute seule.
 
 ## Le pédalier
 
-Porte anti-bruit, compresseur, overdrive, drive transparent, fuzz, chorus, phaser,
-flanger, trémolo, écho, réverb, et 9 autres au rangement (boost, distorsion, fuzz
-au germanium, fuzz à l'octave, vibe, égaliseur, écho à bande, réverb à ressorts…).
+Sur la planche : porte anti-bruit, compresseur, overdrive, drive transparent, fuzz,
+chorus, phaser, flanger, trémolo, écho, réverb. Au rangement, 24 autres :
+
+- **Saturation** : boost, distorsion, fuzz au germanium, fuzz à l'octave, velours.
+- **Modulation** : vibe, rotative, doubleur.
+- **Échos et réverbs** : écho à bande, double écho, écho numérique calé sur le tempo
+  (ping-pong, évolution), réverb à ressorts, réverb numérique (huit espaces, de la
+  pièce au canyon), réverb par réponse impulsionnelle.
+- **Basse** : drive, fuzz, DI, sous-octave, filtre d'enveloppe, sustain, et une
+  basse fuzz stéréo (fuzz médium compressée au centre, fuzz sombres sur les côtés).
+- **Synthé** guitare et basse : onze sons qui suivent la note jouée, à choisir dans
+  une liste sur l'écran de la pédale.
+- **Égaliseur** et pédale **NAM** pour ses propres profils.
 
 ![Le pédalier](images/pedalier.jpg)
 
@@ -45,8 +61,9 @@ au germanium, fuzz à l'octave, vibe, égaliseur, écho à bande, réverb à res
 |---|---|
 | ![Arrière de l'ampli](images/arriere.jpg) | ![Enceinte et micros](images/enceinte.jpg) |
 
-Enceintes de 1×12 à 4×12 et 1×15, micros dynamique, ruban ou statique, cabine,
-studio ou salle. On peut aussi charger sa propre réponse d'enceinte.
+Enceintes de 1×12 à 4×12 et 1×15, une ou deux à la fois, micros dynamique, ruban
+ou statique, cabine, studio ou salle. On peut aussi charger sa propre réponse
+d'enceinte ou un profil NAM.
 
 ## En 3D
 
@@ -105,4 +122,4 @@ vérifier tout de suite.
 Version de test, en cours de mise au point. Le code source n'est pas publié ici :
 ce dépôt ne contient que les fichiers à installer.
 
-Les noms des amplis sont des clins d'œil : aucun lien avec les fabricants.
+Les noms des amplis et des pédales sont génériques : aucun lien avec les fabricants.

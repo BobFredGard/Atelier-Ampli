@@ -34,6 +34,8 @@
 - **Prise de son** : une ou deux enceintes, haut-parleurs, deux micros par enceinte
   placés à la souris, pièce.
 - **Comparaison A/B**, tempo de la session ou TAP, commande par MIDI.
+- **Préréglages à toi** : enregistrer, remplacer, et exporter ou importer (un seul ou
+  tous d'un coup) pour les garder ou les partager.
 - **Interface 2D ou 3D**, du petit écran à la 4K. Fonctionne **sans internet**.
 - **Mise à jour automatique** : rien à faire, la nouvelle version s'installe toute seule.
 
@@ -48,7 +50,7 @@ chorus, phaser, flanger, trémolo, écho, réverb. Au rangement, 24 autres :
   (ping-pong, évolution), réverb à ressorts, réverb numérique (huit espaces, de la
   pièce au canyon), réverb par réponse impulsionnelle.
 - **Basse** : drive, fuzz, DI, sous-octave, filtre d'enveloppe, sustain, et une
-  basse fuzz stéréo (fuzz médium compressée au centre, fuzz sombres sur les côtés).
+  basse stéréo à trois fuzz (médium et compressée au centre, sombres sur les côtés).
 - **Synthé** guitare et basse : onze sons qui suivent la note jouée, à choisir dans
   une liste sur l'écran de la pédale.
 - **Égaliseur** et pédale **NAM** pour ses propres profils.

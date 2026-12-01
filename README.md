@@ -38,7 +38,7 @@
   la suivante sort quand on pose la précédente).
 - **Effets en stéréo** après l'enceinte : chorus, échos, réverbs, trémolo…
 - **Prise de son** : une ou deux enceintes, haut-parleurs, deux micros par enceinte
-  placés à la souris, pièce. Timbre des enceintes guitare calé sur 69 réponses de baffles
+  placés à la souris, pièce, un fader de volume pour chacun. Timbre des enceintes guitare calé sur 69 réponses de baffles
   (IR : Darwin's Cat, darwinscat.com, CC BY 4.0).
 - **Comparaison A/B**, tempo de la session ou TAP, commande par MIDI.
 - **Accordeur** intégré (touche T ou pédalier MIDI) : juste au centième, cordes de la

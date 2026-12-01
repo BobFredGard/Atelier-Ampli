@@ -28,8 +28,9 @@
   ou en choisir directement sur TONE3000.
 - **83 préréglages** en 11 genres : clair et jazz, funk et soul, country et surf,
   blues, rock, hard rock, métal, planant, fuzz et psyché, basse, synthé.
-- **35 pédales** à placer dans l'ordre voulu en les faisant glisser, dont six pour
-  la basse et un synthé guitare et basse.
+- **37 pédales** à placer dans l'ordre voulu en les faisant glisser, dont six pour
+  la basse, un synthé guitare et basse, et trois pédales NAM (une seule au rangement :
+  la suivante sort quand on pose la précédente).
 - **Effets en stéréo** après l'enceinte : chorus, échos, réverbs, trémolo…
 - **Prise de son** : une ou deux enceintes, haut-parleurs, deux micros par enceinte
   placés à la souris, pièce.
@@ -57,7 +58,8 @@ chorus, phaser, flanger, trémolo, écho, réverb. Au rangement, 24 autres :
   basse stéréo à trois fuzz (médium et compressée au centre, sombres sur les côtés).
 - **Synthé** guitare et basse : onze sons qui suivent la note jouée, à choisir dans
   une liste sur l'écran de la pédale.
-- **Égaliseur** et pédale **NAM** pour ses propres profils.
+- **Égaliseur** et trois pédales **NAM** pour ses propres profils (des pédales de drive
+  de TONE3000, par exemple).
 
 ![Le pédalier](images/pedalier.jpg)
 

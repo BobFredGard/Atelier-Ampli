@@ -24,10 +24,14 @@
   enregistrements d'amplis réels : moderne à fort gain, boutique américaine, lead
   américaine, britannique 50 W, petites 15 W, 5 W et 1 W, clair 60, et quatre
   amplis basse (Basse 59, 60, 70 et moderne). En plus : l'Atelier, à réglage libre.
+  Les canaux crunch et saturés sonnent juste grave, médium et aigu à midi, avec de la
+  marge pour régler dans les deux sens.
 - **Profils NAM** : charger ses propres captures d'amplis, de pédales ou d'enceintes,
   ou en choisir directement sur TONE3000.
 - **83 préréglages** en 11 genres : clair et jazz, funk et soul, country et surf,
-  blues, rock, hard rock, métal, planant, fuzz et psyché, basse, synthé.
+  blues, rock, hard rock, métal, planant, fuzz et psyché, basse, synthé. Blues, rock,
+  hard rock, métal et fuzz partagent le grain du « Lead brûlant » (égaliseur de sortie
+  et rack de studio).
 - **44 pédales** à placer dans l'ordre voulu en les faisant glisser, dont deux overdrives
   à fort gain, une wah-wah,
   un transpositeur à pédale, deux compresseurs de studio (optique à lampes et FET), six pour la basse, un synthé guitare et basse, et trois pédales NAM (une seule au rangement :

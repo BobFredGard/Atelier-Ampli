@@ -39,6 +39,8 @@
   guitare ou de la basse, La réglable, son coupé pendant qu'on s'accorde.
 - **Égaliseur de sortie** (touche E) : six bandes, passe-haut et passe-bas, réglés en
   tirant des points sur la courbe, avec le spectre du son en barres.
+- **Rack de studio** (touche B) : compresseurs et égaliseurs de studio en rack, quatre
+  emplacements avant l'égaliseur de sortie.
 - **Préréglages à toi** : enregistrer, remplacer, et exporter ou importer (un seul ou
   tous d'un coup) pour les garder ou les partager.
 - **Interface 2D ou 3D**, du petit écran à la 4K. Fonctionne **sans internet**.
@@ -105,6 +107,17 @@ fréquence et le gain, la molette règle la largeur (Q), et le spectre du son s'
 derrière la courbe, en barres. Il est gardé dans chaque préréglage.
 
 ![L'égaliseur de sortie](images/egaliseur.jpg)
+
+## Le rack de studio
+
+Quatre emplacements en série, juste avant l'égaliseur de sortie, chacun avec le module
+qu'on veut, comme dans une baie de studio : compresseur de bus, égaliseur passif à
+lampes, égaliseur de console (quatre bandes et coupe-bas), compresseur à lampes
+vari-mu, limiteur de crête, compresseur optique et compresseur FET. Façades de
+matériel de studio : vumètres à aiguille, poussoirs de taux, levier de mode. On change
+deux modules de place en glissant leur oreille ; le rack est gardé dans chaque préréglage.
+
+![Le rack de studio](images/rack.jpg)
 
 ## Installation
 

@@ -25,21 +25,22 @@
   américaine, britannique 50 W, petites 15 W, 5 W et 1 W, clair 60, et quatre
   amplis basse (Basse 59, 60, 70 et moderne). En plus : l'Atelier, à réglage libre.
   Les canaux crunch et saturés sonnent juste grave, médium et aigu à midi, avec de la
-  marge pour régler dans les deux sens.
+  marge pour régler dans les deux sens. Tous les canaux sortent au même volume.
 - **Profils NAM** : charger ses propres captures d'amplis, de pédales ou d'enceintes,
   ou en choisir directement sur TONE3000.
 - **83 préréglages** en 11 genres : clair et jazz, funk et soul, country et surf,
   blues, rock, hard rock, métal, planant, fuzz et psyché, basse, synthé. Blues, rock,
   hard rock, métal et fuzz partagent le grain du « Lead brûlant » (égaliseur de sortie
-  et rack de studio).
+  et rack de studio). Tous au même volume.
 - **44 pédales** à placer dans l'ordre voulu en les faisant glisser, dont deux overdrives
   à fort gain, une wah-wah,
   un transpositeur à pédale, deux compresseurs de studio (optique à lampes et FET), six pour la basse, un synthé guitare et basse, et trois pédales NAM (une seule au rangement :
   la suivante sort quand on pose la précédente).
 - **Effets en stéréo** après l'enceinte : chorus, échos, réverbs, trémolo…
 - **Prise de son** : une ou deux enceintes, haut-parleurs, deux micros par enceinte
-  placés à la souris, pièce, un fader de volume pour chacun. Timbre des enceintes guitare calé sur 69 réponses de baffles
-  (IR : Darwin's Cat, darwinscat.com, CC BY 4.0).
+  placés à la souris, pièce, un fader de volume pour chacun. Timbre de chaque coffret,
+  haut-parleur et micro rapproché de vraies prises de baffles (IR : Origin Effects IR
+  Cab Library ; Darwin's Cat guitare et basse, darwinscat.com, CC BY 4.0).
 - **Comparaison A/B**, tempo de la session ou TAP, commande par MIDI.
 - **Accordeur** intégré (touche T ou pédalier MIDI) : juste au centième, cordes de la
   guitare ou de la basse, La réglable, son coupé pendant qu'on s'accorde.

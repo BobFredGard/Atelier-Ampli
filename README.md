@@ -174,4 +174,6 @@ vérifier tout de suite.
 Version de test, en cours de mise au point. Le code source n'est pas publié ici :
 ce dépôt ne contient que les fichiers à installer.
 
-Les noms des amplis et des pédales sont génériques : aucun lien avec les fabricants.
+Les noms des amplis et des pédales sont inventés. Certains rappellent le matériel dont
+le circuit s'inspire (les pédales FreeMan, par exemple) : ce projet n'a aucun lien avec
+ses fabricants, n'est ni approuvé ni soutenu par eux, et leurs marques leur appartiennent.

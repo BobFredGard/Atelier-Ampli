@@ -51,6 +51,9 @@
 - **Préréglages à toi** : enregistrer, remplacer, et exporter ou importer (un seul ou
   tous d'un coup) pour les garder ou les partager.
 - **Interface 2D ou 3D**, du petit écran à la 4K. Fonctionne **sans internet**.
+- **Calcul économe** pour les ordinateurs portables (Atelier, « Calcul audio ») : si le
+  son hache, presque deux fois moins de calcul pour l'ampli, contre un peu de
+  grésillement dans l'aigu des sons saturés.
 - **Mise à jour automatique** : rien à faire, la nouvelle version s'installe toute seule.
 
 ## Le pédalier

@@ -50,6 +50,10 @@
   emplacements avant l'égaliseur de sortie.
 - **Préréglages à toi** : enregistrer, remplacer, et exporter ou importer (un seul ou
   tous d'un coup) pour les garder ou les partager.
+- **Quatre scènes** par préréglage : de gros commutateurs entre les deux rangées du
+  pédalier. Chaque scène garde tout le son (ampli, pédales et leurs places, enceintes,
+  égaliseur, rack) : on passe de l'une à l'autre sans changer de préréglage, sans
+  coupure si le canal reste le même. Un clic la rappelle, un appui long l'enregistre.
 - **Interface 2D ou 3D**, du petit écran à la 4K. Fonctionne **sans internet**.
 - **Calcul économe** pour les ordinateurs portables (Atelier, « Calcul audio ») : si le
   son hache, presque deux fois moins de calcul pour l'ampli, contre un peu de

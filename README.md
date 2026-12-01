@@ -28,7 +28,8 @@
   ou en choisir directement sur TONE3000.
 - **83 préréglages** en 11 genres : clair et jazz, funk et soul, country et surf,
   blues, rock, hard rock, métal, planant, fuzz et psyché, basse, synthé.
-- **42 pédales** à placer dans l'ordre voulu en les faisant glisser, dont une wah-wah,
+- **44 pédales** à placer dans l'ordre voulu en les faisant glisser, dont deux overdrives
+  à fort gain, une wah-wah,
   un transpositeur à pédale, deux compresseurs de studio (optique à lampes et FET), six pour la basse, un synthé guitare et basse, et trois pédales NAM (une seule au rangement :
   la suivante sort quand on pose la précédente).
 - **Effets en stéréo** après l'enceinte : chorus, échos, réverbs, trémolo…
@@ -49,7 +50,7 @@
 ## Le pédalier
 
 Sur la planche : porte anti-bruit, compresseur, overdrive, drive transparent, fuzz,
-chorus, phaser, flanger, trémolo, écho, réverb. Au rangement, 31 autres :
+chorus, phaser, flanger, trémolo, écho, réverb. Au rangement, 33 autres :
 
 - **Dynamique** : deux compresseurs de studio, l'un **optique à lampes** (compression
   douce, relâchement en deux temps, mode limiteur, mélange parallèle), l'autre à
@@ -60,7 +61,10 @@ chorus, phaser, flanger, trémolo, écho, réverb. Au rangement, 31 autres :
   octaves vers le haut ou le bas, d'une quinte, d'une quarte ou d'une tierce, la plonge
   de trois octaves, la double de deux voix légèrement fausses, ou baisse l'accordage par
   demi-tons ; seule ou mêlée à la note jouée.
-- **Saturation** : boost, distorsion, fuzz au germanium, fuzz à l'octave, velours.
+- **Saturation** : boost, distorsion, fuzz au germanium, fuzz à l'octave, velours, et
+  deux overdrives à fort gain : **FreeMan OD** (grave serré, bouton **tight** qui allège
+  le grave avant la saturation) et **FreeMan Dirty** (moins chargée, médium en avant,
+  réglage de médium et interrupteur tight) ; grave, aigu et présence sur les deux.
 - **Modulation** : vibe, rotative, doubleur.
 - **Échos et réverbs** : écho à bande, double écho, écho numérique calé sur le tempo
   (ping-pong, évolution), réverb à ressorts, réverb numérique (huit espaces, de la

@@ -34,6 +34,8 @@
 - **Prise de son** : une ou deux enceintes, haut-parleurs, deux micros par enceinte
   placés à la souris, pièce.
 - **Comparaison A/B**, tempo de la session ou TAP, commande par MIDI.
+- **Accordeur** intégré (touche T ou pédalier MIDI) : juste au centième, cordes de la
+  guitare ou de la basse, La réglable, son coupé pendant qu'on s'accorde.
 - **Préréglages à toi** : enregistrer, remplacer, et exporter ou importer (un seul ou
   tous d'un coup) pour les garder ou les partager.
 - **Interface 2D ou 3D**, du petit écran à la 4K. Fonctionne **sans internet**.
@@ -72,6 +74,14 @@ d'enceinte ou un profil NAM.
 | Ampli | Pédalier |
 |---|---|
 | ![Ampli en 3D](images/ampli-3d.jpg) | ![Pédalier en 3D](images/pedalier-3d.jpg) |
+
+## L'accordeur
+
+Une touche (T), ou un appui long sur le pédalier : l'aiguille dit de combien la corde
+est fausse, ♭ ou ♯ de quel côté tourner, et la bande s'arrête quand c'est juste.
+Guitare, 7 cordes, drop D, basse 4 et 5 cordes ou chromatique ; La de 415 à 466 Hz.
+
+![L'accordeur](images/accordeur.jpg)
 
 ## Installation
 

@@ -32,8 +32,8 @@
   blues, rock, hard rock, métal, planant, fuzz et psyché, basse, synthé. Blues, rock,
   hard rock, métal et fuzz partagent le grain du « Lead brûlant » (égaliseur de sortie
   et rack de studio). Tous au même volume.
-- **44 pédales** à placer dans l'ordre voulu en les faisant glisser, dont deux overdrives
-  à fort gain, une wah-wah,
+- **45 pédales** à placer dans l'ordre voulu en les faisant glisser, dont deux overdrives
+  à fort gain, un crunch léger qui colore selon le micro (simple ou double bobinage), une wah-wah,
   un transpositeur à pédale, deux compresseurs de studio (optique à lampes et FET), six pour la basse, un synthé guitare et basse, et trois pédales NAM (une seule au rangement :
   la suivante sort quand on pose la précédente).
 - **Effets en stéréo** après l'enceinte : chorus, échos, réverbs, trémolo…
@@ -63,7 +63,7 @@
 ## Le pédalier
 
 Sur la planche : porte anti-bruit, compresseur, overdrive, drive transparent, fuzz,
-chorus, phaser, flanger, trémolo, écho, réverb. Au rangement, 33 autres :
+chorus, phaser, flanger, trémolo, écho, réverb. Au rangement, 34 autres :
 
 - **Dynamique** : deux compresseurs de studio, l'un **optique à lampes** (compression
   douce, relâchement en deux temps, mode limiteur, mélange parallèle), l'autre à
@@ -78,6 +78,9 @@ chorus, phaser, flanger, trémolo, écho, réverb. Au rangement, 33 autres :
   deux overdrives à fort gain : **FreeMan OD** (grave serré, bouton **tight** qui allège
   le grave avant la saturation) et **FreeMan Dirty** (moins chargée, médium en avant,
   réglage de médium et interrupteur tight) ; grave, aigu et présence sur les deux.
+  **Bobinage**, un crunch léger qui colore selon le micro de la guitare : interrupteur
+  **MICRO** sur simple bobinage (du corps dans le grave, un grain dissymétrique, des aigus
+  adoucis) ou sur double bobinage (grave tenu hors de la saturation, plus de marge, plus d'air).
 - **Modulation** : vibe, rotative, doubleur.
 - **Échos et réverbs** : écho à bande, double écho, écho numérique calé sur le tempo
   (ping-pong, évolution), réverb à ressorts, réverb numérique (huit espaces, de la

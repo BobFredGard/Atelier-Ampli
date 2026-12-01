@@ -28,8 +28,8 @@
   ou en choisir directement sur TONE3000.
 - **83 préréglages** en 11 genres : clair et jazz, funk et soul, country et surf,
   blues, rock, hard rock, métal, planant, fuzz et psyché, basse, synthé.
-- **38 pédales** à placer dans l'ordre voulu en les faisant glisser, dont six pour
-  la basse, un synthé guitare et basse, et trois pédales NAM (une seule au rangement :
+- **40 pédales** à placer dans l'ordre voulu en les faisant glisser, dont deux
+  compresseurs de studio (optique à lampes et FET), six pour la basse, un synthé guitare et basse, et trois pédales NAM (une seule au rangement :
   la suivante sort quand on pose la précédente).
 - **Effets en stéréo** après l'enceinte : chorus, échos, réverbs, trémolo…
 - **Prise de son** : une ou deux enceintes, haut-parleurs, deux micros par enceinte
@@ -47,8 +47,11 @@
 ## Le pédalier
 
 Sur la planche : porte anti-bruit, compresseur, overdrive, drive transparent, fuzz,
-chorus, phaser, flanger, trémolo, écho, réverb. Au rangement, 24 autres :
+chorus, phaser, flanger, trémolo, écho, réverb. Au rangement, 29 autres :
 
+- **Dynamique** : deux compresseurs de studio, l'un **optique à lampes** (compression
+  douce, relâchement en deux temps, mode limiteur, mélange parallèle), l'autre à
+  **transistor FET** (attaque en microsecondes, taux 4, 8, 12, 20 ou « tous »).
 - **Saturation** : boost, distorsion, fuzz au germanium, fuzz à l'octave, velours.
 - **Modulation** : vibe, rotative, doubleur.
 - **Échos et réverbs** : écho à bande, double écho, écho numérique calé sur le tempo

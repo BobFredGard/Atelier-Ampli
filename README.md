@@ -36,6 +36,8 @@
 - **Comparaison A/B**, tempo de la session ou TAP, commande par MIDI.
 - **Accordeur** intégré (touche T ou pédalier MIDI) : juste au centième, cordes de la
   guitare ou de la basse, La réglable, son coupé pendant qu'on s'accorde.
+- **Égaliseur de sortie** (touche E) : six bandes, passe-haut et passe-bas, réglés en
+  tirant des points sur la courbe, avec le spectre du son en barres.
 - **Préréglages à toi** : enregistrer, remplacer, et exporter ou importer (un seul ou
   tous d'un coup) pour les garder ou les partager.
 - **Interface 2D ou 3D**, du petit écran à la 4K. Fonctionne **sans internet**.
@@ -82,6 +84,16 @@ est fausse, ♭ ou ♯ de quel côté tourner, et la bande s'arrête quand c'est
 Guitare, 7 cordes, drop D, basse 4 et 5 cordes ou chromatique ; La de 415 à 466 Hz.
 
 ![L'accordeur](images/accordeur.jpg)
+
+## L'égaliseur de sortie
+
+Le dernier réglage avant la sortie, sur tout le son : enceintes, et basse stéréo ou
+synthé qui sortent en direct. Six bandes (cloche, plateau grave ou aigu, encoche), un
+passe-haut et un passe-bas jusqu'à 48 dB par octave. On tire un point pour la
+fréquence et le gain, la molette règle la largeur (Q), et le spectre du son s'affiche
+derrière la courbe, en barres. Il est gardé dans chaque préréglage.
+
+![L'égaliseur de sortie](images/egaliseur.jpg)
 
 ## Installation
 

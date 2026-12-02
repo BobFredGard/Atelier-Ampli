@@ -125,7 +125,8 @@ Le dernier réglage avant la sortie, sur tout le son : enceintes, et basse stér
 synthé qui sortent en direct. Six bandes (cloche, plateau grave ou aigu, encoche), un
 passe-haut et un passe-bas jusqu'à 48 dB par octave. On tire un point pour la
 fréquence et le gain, la molette règle la largeur (Q), et le spectre du son s'affiche
-derrière la courbe, en barres. Il est gardé dans chaque préréglage.
+derrière la courbe, en barres. La courbe s'affiche à plat et transparente sur la scène,
+l'ampli visible derrière, avec les réglages en bas. Il est gardé dans chaque préréglage.
 
 ![L'égaliseur de sortie](images/egaliseur.jpg)
 
@@ -143,8 +144,9 @@ deux modules de place en glissant leur oreille ; le rack est gardé dans chaque 
 ## La régie, en 3D
 
 Au fond de la salle de la vue 3D : une console de mixage, deux écoutes et un rack en
-noyer. En 3D, le bouton RACK amène la caméra devant ce rack : les modules y sont
-montés et se règlent sur place, la console floue à côté. Le bouton ÉQ affiche la courbe
+noyer. Les modules du rack de studio y sont montés en vrai volume : boutons qu'on
+tourne à la souris, vu-mètres à aiguille, diodes, touches qui s'enfoncent, inverseurs à
+levier. En 3D, le bouton RACK amène la caméra devant ce rack, la console floue à côté. Le bouton ÉQ affiche la courbe
 de l'égaliseur sur une grande vitre posée sur la console, et l'on voit le studio flou
 au travers ; les points se tirent directement sur la vitre.
 

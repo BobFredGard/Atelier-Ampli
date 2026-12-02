@@ -50,7 +50,7 @@
   emplacements avant l'égaliseur de sortie.
 - **Préréglages à toi** : enregistrer, remplacer, et exporter ou importer (un seul ou
   tous d'un coup) pour les garder ou les partager.
-- **Quatre scènes** par préréglage : de gros commutateurs entre les deux rangées du
+- **Six scènes** par préréglage : de gros commutateurs entre les deux rangées du
   pédalier. Chaque scène garde tout le son (ampli, pédales et leurs places, enceintes,
   égaliseur, rack) : on passe de l'une à l'autre sans changer de préréglage, sans
   coupure si le canal reste le même. Un clic la rappelle, un appui long l'enregistre.

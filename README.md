@@ -54,7 +54,8 @@
   pédalier. Chaque scène garde tout le son (ampli, pédales et leurs places, enceintes,
   égaliseur, rack) : on passe de l'une à l'autre sans changer de préréglage, sans
   coupure si le canal reste le même. Un clic la rappelle, un appui long l'enregistre.
-- **Interface 2D ou 3D**, du petit écran à la 4K. Fonctionne **sans internet**.
+- **Interface 2D ou 3D**, du petit écran à la 4K, avec une régie en 3D pour le rack et
+  l'égaliseur. Fonctionne **sans internet**.
 - **Calcul économe** pour les ordinateurs portables (Atelier, « Calcul audio ») : si le
   son hache, presque deux fois moins de calcul pour l'ampli, contre un peu de
   grésillement dans l'aigu des sons saturés.
@@ -138,6 +139,18 @@ matériel de studio : vumètres à aiguille, poussoirs de taux, levier de mode. 
 deux modules de place en glissant leur oreille ; le rack est gardé dans chaque préréglage.
 
 ![Le rack de studio](images/rack.jpg)
+
+## La régie, en 3D
+
+Au fond de la salle de la vue 3D : une console de mixage, deux écoutes et un rack en
+noyer. En 3D, le bouton RACK amène la caméra devant ce rack : les modules y sont
+montés et se règlent sur place, la console floue à côté. Le bouton ÉQ affiche la courbe
+de l'égaliseur sur une grande vitre posée sur la console, et l'on voit le studio flou
+au travers ; les points se tirent directement sur la vitre.
+
+| Le rack dans la régie | L'égaliseur sur la vitre |
+|---|---|
+| ![Le rack de studio dans la régie 3D](images/rack-3d.jpg) | ![L'égaliseur de sortie sur la vitre de la régie](images/egaliseur-3d.jpg) |
 
 ## Installation
 

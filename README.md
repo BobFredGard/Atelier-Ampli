@@ -128,7 +128,7 @@ fréquence et le gain, la molette règle la largeur (Q), et le spectre du son s'
 derrière la courbe, en barres. La courbe s'affiche à plat et transparente sur la scène,
 l'ampli visible derrière, avec les réglages en bas. Il est gardé dans chaque préréglage.
 
-![L'égaliseur de sortie](images/egaliseur.jpg)
+![L'égaliseur de sortie](images/egaliseur-plat.jpg)
 
 ## Le rack de studio
 

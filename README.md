@@ -46,7 +46,7 @@
   guitare ou de la basse, La réglable, son coupé pendant qu'on s'accorde.
 - **Égaliseur de sortie** (touche E) : six bandes, passe-haut et passe-bas, réglés en
   tirant des points sur la courbe, avec le spectre du son en barres.
-- **Rack de studio** (touche B) : compresseurs et égaliseurs de studio en rack, quatre
+- **Rack de studio** (touche R) : compresseurs et égaliseurs de studio en rack, quatre
   emplacements avant l'égaliseur de sortie.
 - **Préréglages à toi** : enregistrer, remplacer, et exporter ou importer (un seul ou
   tous d'un coup) pour les garder ou les partager.
@@ -54,6 +54,9 @@
   pédalier. Chaque scène garde tout le son (ampli, pédales et leurs places, enceintes,
   égaliseur, rack) : on passe de l'une à l'autre sans changer de préréglage, sans
   coupure si le canal reste le même. Un clic la rappelle, un appui long l'enregistre.
+- **Raccourcis clavier** : 1 à 6 pour les scènes ; P pédalier, A ampli, B enceinte ;
+  R rack, E égaliseur, Q rangement des pédales, T accordeur ; Ctrl+S enregistrer le
+  préréglage, Maj+S remplacer tout de suite le préréglage chargé.
 - **Interface 2D ou 3D**, du petit écran à la 4K, avec une régie en 3D pour le rack et
   l'égaliseur. Fonctionne **sans internet**.
 - **Calcul économe** pour les ordinateurs portables (Atelier, « Calcul audio ») : si le

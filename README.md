@@ -63,6 +63,8 @@
   son hache, presque deux fois moins de calcul pour l'ampli, contre un peu de
   grésillement dans l'aigu des sons saturés.
 - **Mise à jour automatique** : rien à faire, la nouvelle version s'installe toute seule.
+  Un clic sur le numéro de version, en haut à gauche, montre ce qu'apportent les cinq
+  dernières versions.
 
 ## Le pédalier
 
@@ -119,8 +121,9 @@ d'enceinte ou un profil NAM.
 Une touche (T), ou un appui long sur le pédalier : l'aiguille dit de combien la corde
 est fausse, ♭ ou ♯ de quel côté tourner, et la bande s'arrête quand c'est juste.
 Guitare, 7 cordes, drop D, basse 4 et 5 cordes ou chromatique ; La de 415 à 466 Hz.
+Le grand cadran s'affiche à plat sur la scène, en transparence, l'ampli flou derrière.
 
-![L'accordeur](images/accordeur.jpg)
+![L'accordeur](images/accordeur-plat.jpg)
 
 ## L'égaliseur de sortie
 
@@ -141,8 +144,9 @@ lampes, égaliseur de console (quatre bandes et coupe-bas), compresseur à lampe
 vari-mu, limiteur de crête, compresseur optique et compresseur FET. Façades de
 matériel de studio : vumètres à aiguille, poussoirs de taux, levier de mode. On change
 deux modules de place en glissant leur oreille ; le rack est gardé dans chaque préréglage.
+Comme l'égaliseur, il s'affiche sur la scène en transparence : on voit l'ampli entre les modules.
 
-![Le rack de studio](images/rack.jpg)
+![Le rack de studio](images/rack-plat.jpg)
 
 ## La régie, en 3D
 
@@ -151,11 +155,16 @@ noyer. Les modules du rack de studio y sont montés en vrai volume : boutons qu'
 tourne à la souris, vu-mètres à aiguille, diodes, touches qui s'enfoncent, inverseurs à
 levier. En 3D, le bouton RACK amène la caméra devant ce rack, la console floue à côté. Le bouton ÉQ affiche la courbe
 de l'égaliseur sur une grande vitre posée sur la console, et l'on voit le studio flou
-au travers ; les points se tirent directement sur la vitre.
+au travers ; les points se tirent directement sur la vitre. Passé derrière la vitre,
+côté studio, on voit la courbe de dos, en miroir, comme à travers du verre.
 
 | Le rack dans la régie | L'égaliseur sur la vitre |
 |---|---|
 | ![Le rack de studio dans la régie 3D](images/rack-3d.jpg) | ![L'égaliseur de sortie sur la vitre de la régie](images/egaliseur-3d.jpg) |
+
+| La vitre vue de dos | Les nouveautés des dernières versions |
+|---|---|
+| ![La courbe de l'égaliseur vue de dos, en miroir](images/egaliseur-dos.jpg) | ![La fenêtre des nouveautés](images/nouveautes.jpg) |
 
 ## Installation
 

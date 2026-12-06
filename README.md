@@ -42,7 +42,9 @@
   placés à la souris, pièce, un fader de volume pour chacun. Timbre de chaque coffret,
   haut-parleur et micro rapproché de vraies prises de baffles (IR : Origin Effects IR
   Cab Library ; Darwin's Cat guitare et basse, darwinscat.com, CC BY 4.0 ; Science Amps
-  pour le 4×12 basse).
+  pour les 4×12 guitare et basse). Bouton **IR OD** : second recalage à l'essai, ajusté
+  sur les IR gratuites d'overdriven.fr, pour comparer. Fiches des amplis, enceintes et
+  haut-parleurs (boutons « i »).
 - **Comparaison A/B**, tempo de la session ou TAP, commande par MIDI.
 - **Accordeur** intégré (touche T ou pédalier MIDI) : juste au centième, cordes de la
   guitare ou de la basse, La réglable, son coupé pendant qu'on s'accorde.

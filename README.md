@@ -113,7 +113,7 @@ chorus, phaser, flanger, trémolo, écho, réverb. Au rangement, 34 autres :
 - **Deux égaliseurs** et trois pédales **NAM** pour ses propres profils (des pédales de drive
   de TONE3000, par exemple).
 
-![Le pédalier](images/pedalier.jpg)
+![Le pédalier](images/pedalier-cables.jpg)
 
 Rangée du bas, après le Synthé : le câble noir porte la guitare vers l'ampli (Compresseur, Overdrive), la paire blanche et rouge porte le synthé à travers l'Écho, le Chorus et la Réverb, puis part au rack.
 
@@ -132,7 +132,7 @@ charger sa propre réponse d'enceinte.
 
 | Ampli | Pédalier |
 |---|---|
-| ![Ampli en 3D](images/ampli-3d.jpg) | ![Pédalier en 3D](images/pedalier-3d.jpg) |
+| ![Ampli en 3D](images/ampli-3d.jpg) | ![Pédalier en 3D](images/pedalier-3d-cables.jpg) |
 
 ## L'accordeur
 

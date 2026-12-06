@@ -115,6 +115,8 @@ chorus, phaser, flanger, trémolo, écho, réverb. Au rangement, 34 autres :
 
 ![Le pédalier](images/pedalier.jpg)
 
+Rangée du bas, après le Synthé : le câble noir porte la guitare vers l'ampli (Compresseur, Overdrive), la paire blanche et rouge porte le synthé à travers l'Écho, le Chorus et la Réverb, puis part au rack.
+
 ## L'arrière et l'enceinte
 
 | Arrière de l'ampli | Enceinte et micros |

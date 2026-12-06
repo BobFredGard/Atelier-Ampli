@@ -20,10 +20,12 @@
 - **Des lampes simulées pour de vrai** : préampli, réglages de tonalité, étage de
   puissance, transformateur et alimentation calculés à chaque échantillon. L'ampli
   chauffe, sature et s'affaisse quand on attaque fort, comme un vrai.
-- **12 têtes d'ampli, guitare et basse**, chacune avec ses canaux, réglées sur des
+- **16 têtes d'ampli, guitare et basse**, chacune avec ses canaux, réglées sur des
   enregistrements d'amplis réels : moderne à fort gain, boutique américaine, lead
   américaine, britannique 50 W, petites 15 W, 5 W et 1 W, clair 60, et quatre
-  amplis basse (Basse 59, 60, 70 et moderne). En plus : l'Atelier, à réglage libre.
+  amplis basse (Basse 59, 60, 70 et moderne). Quatre autres sont calibrées sur des
+  profils NAM d'amplis réels : Mésa Redresseur, Pivoine 7606, Marquis T-15 et
+  Orangeade Terreur. En plus : l'Atelier, à réglage libre.
   Les canaux crunch et saturés sonnent juste grave, médium et aigu à midi, avec de la
   marge pour régler dans les deux sens. Tous les canaux sortent au même volume.
 - **Profils NAM** : charger ses propres captures d'amplis, de pédales ou d'enceintes,

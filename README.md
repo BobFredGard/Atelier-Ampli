@@ -36,7 +36,7 @@
   et rack de studio). Tous au même volume.
 - **46 pédales** à placer dans l'ordre voulu en les faisant glisser, dont deux overdrives
   à fort gain, un crunch léger qui colore selon le micro (simple ou double bobinage), une wah-wah,
-  un transpositeur à pédale, deux compresseurs de studio (optique à lampes et FET), six pour la basse, un synthé guitare et basse, une pédale Nappes (nappe, orgue, cristal joués en accords), et trois pédales NAM (une seule au rangement :
+  un transpositeur à pédale, deux compresseurs de studio (optique à lampes et FET), six pour la basse, un synthé guitare et basse, une pédale Nappes (100 sons joués en accords), et trois pédales NAM (une seule au rangement :
   la suivante sort quand on pose la précédente).
 - **Effets en stéréo** après l'enceinte : chorus, échos, réverbs, trémolo…
 - **Prise de son** : une ou deux enceintes (dont un 4×12 basse, ou un profil NAM ou une
@@ -99,11 +99,14 @@ chorus, phaser, flanger, trémolo, écho, réverb. Au rangement, 34 autres :
   pièce au canyon), réverb par réponse impulsionnelle.
 - **Basse** : drive, fuzz, DI, sous-octave, filtre d'enveloppe, sustain, et une
   basse stéréo à trois fuzz (médium et compressée au centre, sombres sur les côtés).
-- **Synthé** guitare et basse : onze sons qui suivent la note jouée, à choisir dans
-  une liste sur l'écran de la pédale.
-- **Nappes** : nappe, orgue à cabine tournante ou cristal, joués par la guitare en accords
-  (aucune note reconnue, tirés et vibratos compris), en stéréo directement vers le rack ;
-  couper l'ampli ne coupe pas la nappe.
+- **Synthé** guitare et basse : 118 sons qui suivent la note jouée (leads, basses, pincés,
+  cordes, cuivres, claviers et orgues, accords, effets), à choisir dans une liste rangée par
+  thème sur l'écran de la pédale.
+- **Nappes** : 100 sons (nappes, cordes, chœurs, cuivres, orgues, claviers, cloches, synthés,
+  ambiances) joués par la guitare en accords (aucune note reconnue, tirés et vibratos compris).
+- Synthé et Nappes sortent en stéréo directement vers le rack, la guitare continue vers
+  l'ampli ; les pédales stéréo qui les suivent (échos, modulations, réverbs) traitent le
+  synthé, boost, drive et compresseur la guitare. Couper l'ampli ne coupe pas le synthé.
 - **Deux égaliseurs** et trois pédales **NAM** pour ses propres profils (des pédales de drive
   de TONE3000, par exemple).
 

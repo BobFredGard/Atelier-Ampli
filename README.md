@@ -107,6 +107,9 @@ chorus, phaser, flanger, trémolo, écho, réverb. Au rangement, 34 autres :
 - Synthé et Nappes sortent en stéréo directement vers le rack, la guitare continue vers
   l'ampli ; les pédales stéréo qui les suivent (échos, modulations, réverbs) traitent le
   synthé, boost, drive et compresseur la guitare. Couper l'ampli ne coupe pas le synthé.
+- **Branchements visibles** : après un Synthé ou une Nappes, le câble noir porte la guitare
+  vers l'ampli, une paire blanche et rouge (gauche, droite) porte le synthé à travers les
+  pédales stéréo jusqu'au gaffer « VERS LE RACK ». Les câbles, souples, font le tour des pédales.
 - **Deux égaliseurs** et trois pédales **NAM** pour ses propres profils (des pédales de drive
   de TONE3000, par exemple).
 

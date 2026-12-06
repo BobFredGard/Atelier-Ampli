@@ -40,7 +40,7 @@
   la suivante sort quand on pose la précédente).
 - **Effets en stéréo** après l'enceinte : chorus, échos, réverbs, trémolo…
 - **Prise de son** : une ou deux enceintes (dont un 4×12 basse, ou un profil NAM ou une
-  réponse d'enceinte par enceinte), haut-parleurs, deux micros par enceinte
+  réponse d'enceinte par enceinte, chacun avec son volume), haut-parleurs, deux micros par enceinte
   placés à la souris, pièce, un fader de volume pour chacun. Timbre de chaque coffret,
   haut-parleur et micro rapproché de vraies prises de baffles (IR : Origin Effects IR
   Cab Library ; Darwin's Cat guitare et basse, darwinscat.com, CC BY 4.0 ; Science Amps

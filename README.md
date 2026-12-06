@@ -37,10 +37,12 @@
   un transpositeur à pédale, deux compresseurs de studio (optique à lampes et FET), six pour la basse, un synthé guitare et basse, et trois pédales NAM (une seule au rangement :
   la suivante sort quand on pose la précédente).
 - **Effets en stéréo** après l'enceinte : chorus, échos, réverbs, trémolo…
-- **Prise de son** : une ou deux enceintes, haut-parleurs, deux micros par enceinte
+- **Prise de son** : une ou deux enceintes (dont un 4×12 basse, ou un profil NAM ou une
+  réponse d'enceinte par enceinte), haut-parleurs, deux micros par enceinte
   placés à la souris, pièce, un fader de volume pour chacun. Timbre de chaque coffret,
   haut-parleur et micro rapproché de vraies prises de baffles (IR : Origin Effects IR
-  Cab Library ; Darwin's Cat guitare et basse, darwinscat.com, CC BY 4.0).
+  Cab Library ; Darwin's Cat guitare et basse, darwinscat.com, CC BY 4.0 ; Science Amps
+  pour le 4×12 basse).
 - **Comparaison A/B**, tempo de la session ou TAP, commande par MIDI.
 - **Accordeur** intégré (touche T ou pédalier MIDI) : juste au centième, cordes de la
   guitare ou de la basse, La réglable, son coupé pendant qu'on s'accorde.
@@ -106,9 +108,10 @@ chorus, phaser, flanger, trémolo, écho, réverb. Au rangement, 34 autres :
 |---|---|
 | ![Arrière de l'ampli](images/arriere.jpg) | ![Enceinte et micros](images/enceinte.jpg) |
 
-Enceintes de 1×12 à 4×12 et 1×15, une ou deux à la fois, micros dynamique, ruban
-ou statique, cabine, studio ou salle. On peut aussi charger sa propre réponse
-d'enceinte ou un profil NAM.
+Enceintes de 1×12 à 4×12, 1×15 et 4×12 basse, une ou deux à la fois, micros
+dynamique, ruban ou statique, cabine, studio ou salle. Position NAM du sélecteur :
+un profil NAM ou une réponse d'enceinte par enceinte (deux en stéréo). On peut aussi
+charger sa propre réponse d'enceinte.
 
 ## En 3D
 

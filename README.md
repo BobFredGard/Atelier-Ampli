@@ -25,18 +25,24 @@
   américaine, britannique 50 W, petites 15 W, 5 W et 1 W, clair 60, et quatre
   amplis basse (Basse 59, 60, 70 et moderne). Quatre autres sont calibrées sur des
   profils NAM d'amplis réels : Mésa Redresseur, Pivoine 7606, Marquis T-15 et
-  Orangeade Terreur. En plus : l'Atelier, à réglage libre.
+  Orangeade Terreur. En plus : l'Atelier, à réglage libre, et une tête « Plugin VST »
+  qui accueille un plugin d'ampli de l'ordinateur (application autonome).
   Les canaux crunch et saturés sonnent juste grave, médium et aigu à midi, avec de la
   marge pour régler dans les deux sens. Tous les canaux sortent au même volume.
 - **Profils NAM** : charger ses propres captures d'amplis, de pédales ou d'enceintes,
   ou en choisir directement sur TONE3000.
+- **Vos plugins VST3 et AU** (application autonome ; dans un DAW, chargez-les dans le DAW) :
+  jusqu'à six pédales VST, un module VST dans le rack et une tête « Plugin VST » à la place de
+  l'ampli. Chaque plugin est analysé à part : un plugin qui plante est seulement mis de côté.
+  La liste propose les amplis pour la tête, compresseurs, égaliseurs et réverbs pour le rack.
+  La session et les préréglages gardent chaque plugin et ses réglages.
 - **83 préréglages** en 11 genres : clair et jazz, funk et soul, country et surf,
   blues, rock, hard rock, métal, planant, fuzz et psyché, basse, synthé. Blues, rock,
   hard rock, métal et fuzz partagent le grain du « Lead brûlant » (égaliseur de sortie
   et rack de studio). Tous au même volume.
-- **46 pédales** à placer dans l'ordre voulu en les faisant glisser, dont deux overdrives
+- **52 pédales** à placer dans l'ordre voulu en les faisant glisser, dont deux overdrives
   à fort gain, un crunch léger qui colore selon le micro (simple ou double bobinage), une wah-wah,
-  un transpositeur à pédale, deux compresseurs de studio (optique à lampes et FET), six pour la basse, un synthé guitare et basse, une pédale Nappes (100 sons joués en accords), et trois pédales NAM (une seule au rangement :
+  un transpositeur à pédale, deux compresseurs de studio (optique à lampes et FET), six pour la basse, un synthé guitare et basse, une pédale Nappes (100 sons joués en accords), trois pédales NAM et six pédales VST (une seule de chaque au rangement :
   la suivante sort quand on pose la précédente).
 - **Effets en stéréo** après l'enceinte : chorus, échos, réverbs, trémolo…
 - **Prise de son** : une ou deux enceintes (dont un 4×12 basse, ou un profil NAM ou une
@@ -53,7 +59,7 @@
 - **Égaliseur de sortie** (touche E) : six bandes, passe-haut et passe-bas, réglés en
   tirant des points sur la courbe, avec le spectre du son en barres.
 - **Rack de studio** (touche R) : compresseurs et égaliseurs de studio en rack, quatre
-  emplacements avant l'égaliseur de sortie.
+  emplacements avant l'égaliseur de sortie, et un module VST pour vos propres plugins.
 - **Préréglages à toi** : enregistrer, remplacer, et exporter ou importer (un seul ou
   tous d'un coup) pour les garder ou les partager.
 - **Six scènes** par préréglage : de gros commutateurs entre les deux rangées du
@@ -159,7 +165,8 @@ l'ampli visible derrière, avec les réglages en bas. Il est gardé dans chaque 
 Quatre emplacements en série, juste avant l'égaliseur de sortie, chacun avec le module
 qu'on veut, comme dans une baie de studio : compresseur de bus, égaliseur passif à
 lampes, égaliseur de console (quatre bandes et coupe-bas), compresseur à lampes
-vari-mu, limiteur de crête, compresseur optique et compresseur FET. Façades de
+vari-mu, limiteur de crête, compresseur optique et compresseur FET, ou un module VST qui
+accueille un plugin de l'ordinateur (application autonome). Façades de
 matériel de studio : vumètres à aiguille, poussoirs de taux, levier de mode. On change
 deux modules de place en glissant leur oreille ; le rack est gardé dans chaque préréglage.
 Comme l'égaliseur, il s'affiche sur la scène en transparence : on voit l'ampli entre les modules.

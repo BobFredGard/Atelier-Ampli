@@ -1,8 +1,8 @@
 <p align="center">
-  <img src="images/icone.png" width="140" alt="Icône d'Atelier Ampli">
+  <img src="images/icone.png" width="140" alt="Icône de Mes Amps">
 </p>
 
-<h1 align="center">Atelier Ampli</h1>
+<h1 align="center">Mes Amps</h1>
 
 <p align="center">
   Ampli guitare et basse à lampes, simulé composant par composant.<br>
@@ -12,6 +12,12 @@
 <p align="center">
   <a href="https://github.com/BobFredGard/Atelier-Ampli/releases/latest"><b>⬇ Télécharger la dernière version</b></a>
 </p>
+
+> **Nouveau nom.** Depuis la version 0.2.15, l'Atelier Ampli s'appelle **Mes Amps** : c'est sous ce nom
+> qu'il apparaît dans les logiciels de musique, le menu Démarrer et le dossier Applications. Les sessions
+> retrouvent le plugin et les préréglages suivent. La mise à jour automatique fait le changement en deux
+> temps : avec la 0.2.15, les fichiers gardent encore l'ancien nom, puis la version suivante les renomme.
+> L'installateur de la 0.2.15 fait tout de suite le changement complet.
 
 ![L'ampli, vue de face](images/ampli.jpg)
 
@@ -207,7 +213,7 @@ Le plugin VST3 va dans `C:\Program Files\Common Files\VST3\`, l'application dans
 le menu Démarrer. Pour une latence faible dans l'application : bouton **Audio…**,
 choisir **ASIO** (pilote de l'interface audio, ou ASIO4ALL).
 
-Désinstaller : Paramètres > Applications > Atelier Ampli.
+Désinstaller : Paramètres > Applications > Mes Amps.
 
 ### macOS 11 ou plus récent (Apple Silicon et Intel)
 

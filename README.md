@@ -227,6 +227,11 @@ Le VST3 et l'AU vont dans `~/Library/Audio/Plug-Ins/`, l'application dans
 `~/Applications`. Au premier lancement, accepter l'accès au **micro** : c'est
 l'entrée de l'interface audio.
 
+Latence : sur les Mac Apple Silicon, l'application démarre avec un tampon audio de
+64 échantillons, soit environ 2,7 ms entrée et sortie à 48 kHz (hors délai de la carte
+son). En cas de craquements, choisir 128 dans les réglages audio. Dans un logiciel de
+musique, c'est lui qui fixe le tampon.
+
 ### Installation à la main
 
 Les fichiers `.zip` de la page des versions contiennent les mêmes plugins, avec un
@@ -235,14 +240,17 @@ Les fichiers `.zip` de la page des versions contiennent les mêmes plugins, avec
 ## Mise à jour
 
 Rien à faire. À chaque ouverture, le plugin regarde s'il existe une version plus
-récente sur cette page et l'installe sans rien demander. La version installée
+récente sur cette page, la télécharge, la vérifie et l'installe. La version installée
 s'affiche dans la barre du haut, à côté du logo ; le bouton **Atelier** permet de
 vérifier tout de suite.
 
-- **Windows** : les fichiers sont remplacés quand le logiciel de musique et
-  l'application sont fermés.
-- **macOS** : les plugins sont remplacés tout de suite (les recharger),
-  l'application à sa fermeture.
+- **Application** : elle propose ensuite de redémarrer, **Redémarrer maintenant** ou
+  **Plus tard**.
+- **Dans un logiciel de musique** : la nouvelle version sert au prochain chargement du
+  plugin.
+
+Ce fonctionnement vaut à partir de la 0.2.18. Une version plus ancienne s'installe
+encore à la fermeture du logiciel de musique et de l'application.
 
 ## État du projet
 

@@ -42,7 +42,7 @@
   l'ampli. Chaque plugin est analysé à part : un plugin qui plante est seulement mis de côté.
   La liste propose les amplis pour la tête, compresseurs, égaliseurs et réverbs pour le rack.
   La session et les préréglages gardent chaque plugin et ses réglages.
-- **83 préréglages** en 11 genres : clair et jazz, funk et soul, country et surf,
+- **86 préréglages** en 11 genres : clair et jazz, funk et soul, country et surf,
   blues, rock, hard rock, métal, planant, fuzz et psyché, basse, synthé. Blues, rock,
   hard rock, métal et fuzz partagent le grain du « Lead brûlant » (égaliseur de sortie
   et rack de studio). Tous au même volume.
@@ -72,6 +72,8 @@
   pédalier. Chaque scène garde tout le son (ampli, pédales et leurs places, enceintes,
   égaliseur, rack) : on passe de l'une à l'autre sans changer de préréglage, sans
   coupure si le canal reste le même. Un clic la rappelle, un appui long l'enregistre.
+  Le délai et la réverb de la rangée arrière finissent leur queue pendant que la nouvelle
+  scène commence. Au pied : CC MIDI 111 à 116 (fenêtre du plugin ouverte).
 - **Raccourcis clavier** : 1 à 6 pour les scènes ; P pédalier, A ampli, B enceinte ;
   R rack, E égaliseur, Q rangement des pédales, T accordeur ; Ctrl+S enregistrer le
   préréglage, Maj+S remplacer tout de suite le préréglage chargé.

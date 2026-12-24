@@ -26,7 +26,7 @@
 - **Des lampes simulées pour de vrai** : préampli, réglages de tonalité, étage de
   puissance, transformateur et alimentation calculés à chaque échantillon. L'ampli
   chauffe, sature et s'affaisse quand on attaque fort, comme un vrai.
-- **16 têtes d'ampli, guitare et basse**, chacune avec ses canaux, réglées sur des
+- **18 têtes d'ampli, guitare, basse et acoustique**, chacune avec ses canaux, réglées sur des
   enregistrements d'amplis réels : moderne à fort gain, boutique américaine, lead
   américaine, britannique 50 W, petites 15 W, 5 W et 1 W, clair 60, et quatre
   amplis basse (Basse 59, 60, 70 et moderne). Quatre autres sont calibrées sur des
@@ -35,6 +35,8 @@
   qui accueille un plugin d'ampli de l'ordinateur (application autonome).
   Les canaux crunch et saturés sonnent juste grave, médium et aigu à midi, avec de la
   marge pour régler dans les deux sens. Tous les canaux sortent au même volume.
+  Deux têtes de plus pour **guitare électro-acoustique** (Aérienne 60 et Pêcheuse 120), à
+  transistors, calées sur des chiffres publiés, avec leur enceinte 1×8 à aigu (réponse estimée).
 - **Profils NAM** : charger ses propres captures d'amplis, de pédales ou d'enceintes,
   ou en choisir directement sur TONE3000.
 - **Vos plugins VST3 et AU** (application autonome ; dans un DAW, chargez-les dans le DAW) :
@@ -42,8 +44,8 @@
   l'ampli. Chaque plugin est analysé à part : un plugin qui plante est seulement mis de côté.
   La liste propose les amplis pour la tête, compresseurs, égaliseurs et réverbs pour le rack.
   La session et les préréglages gardent chaque plugin et ses réglages.
-- **86 préréglages** en 11 genres : clair et jazz, funk et soul, country et surf,
-  blues, rock, hard rock, métal, planant, fuzz et psyché, basse, synthé. Blues, rock,
+- **88 préréglages** en 12 genres : clair et jazz, funk et soul, country et surf,
+  blues, rock, hard rock, métal, planant, fuzz et psyché, basse, synthé, acoustique. Blues, rock,
   hard rock, métal et fuzz partagent le grain du « Lead brûlant » (égaliseur de sortie
   et rack de studio). Tous au même volume.
 - **52 pédales** à placer dans l'ordre voulu en les faisant glisser, dont deux overdrives
@@ -138,7 +140,7 @@ Rangée du bas, après le Synthé : le câble noir porte la guitare vers l'ampli
 |---|---|
 | ![Arrière de l'ampli](images/arriere.jpg) | ![Enceinte et micros](images/enceinte.jpg) |
 
-Enceintes de 1×12 à 4×12, 1×15 et 4×12 basse, une ou deux à la fois, micros
+Enceintes de 1×12 à 4×12, 1×15 et 4×12 basse, 1×8 acoustique, une ou deux à la fois, micros
 dynamique, ruban ou statique, cabine, studio ou salle. Position NAM du sélecteur :
 un profil NAM ou une réponse d'enceinte par enceinte (deux en stéréo). On peut aussi
 charger sa propre réponse d'enceinte.

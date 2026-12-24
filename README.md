@@ -10,7 +10,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/BobFredGard/Atelier-Ampli/releases/latest"><b>⬇ Télécharger la dernière version (macOS)</b></a>
+  <a href="https://github.com/BobFredGard/Atelier-Ampli/releases/latest"><b>⬇ Télécharger la dernière version</b></a>
 </p>
 
 > **Nouveau nom.** Depuis la version 0.2.15, l'Atelier Ampli s'appelle **Mes Amps** : c'est sous ce nom
@@ -205,12 +205,19 @@ côté studio, on voit la courbe de dos, en miroir, comme à travers du verre.
 ## Installation
 
 Sur la page [**Versions**](https://github.com/BobFredGard/Atelier-Ampli/releases/latest),
-prendre l'installateur pour macOS.
+prendre l'installateur de son système.
 
 ### Windows 10 et 11 (64 bits)
 
-**Le téléchargement pour Windows est suspendu**, le temps de régler une question de licence.
-Une version déjà installée continue de fonctionner, sans mise à jour pour l'instant.
+1. Télécharger **`Atelier-Ampli-windows-installateur.exe`** et le lancer.
+2. Si Windows avertit (« Windows a protégé votre ordinateur ») : *Informations
+   complémentaires*, puis *Exécuter quand même*. L'installateur n'est pas signé.
+3. Relancer le logiciel de musique et lui faire rechercher les nouveaux plugins.
+
+Le plugin VST3 va dans `C:\Program Files\Common Files\VST3\`, l'application dans
+le menu Démarrer. Pour une latence faible dans l'application : bouton **Audio…**,
+choisir **Windows Audio (Low Latency Mode)** ou **Windows Audio (Exclusive Mode)**,
+puis son interface. Dans un logiciel de musique, c'est lui qui gère le pilote audio.
 
 Désinstaller : Paramètres > Applications > Mes Amps.
 
